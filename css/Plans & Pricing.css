@@ -1,0 +1,30 @@
+/* Services & Payment Page Styling */
+
+.plan-card {
+  border: 1px solid #DCECEB;
+}
+
+.plan-card-featured {
+  border: 2px solid #247C86;
+  background-color: #F9FDFD;
+}
+
+.plan-price {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #163B46;
+}
+
+.plan-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid #EEEEEE;
+  color: #555555;
+}
+
+.plan-list li:last-child {
+  border-bottom: none;
+}
+
+.payment-box {
+  background-color: #EAF6F5;
+}

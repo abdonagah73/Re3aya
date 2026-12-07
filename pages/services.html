@@ -1,3 +1,6 @@
+
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -34,7 +37,7 @@
             <a class="nav-link" href="../index.html">Home</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link active" href="services.html">Plans &amp; Pricing</a>
+            <a class="nav-link active" href="../pages/Plans & Pricing.html">Plans &amp; Pricing</a>
           </li>
           <li class="nav-item">
             <a class="nav-link" href="../index.html#services">Services</a>
@@ -48,8 +51,8 @@
         </ul>
 
         <div class="d-flex justify-content-center gap-2">
-          <a href="login.html" class="btn btn-outline-teal">Sign In</a>
-          <a href="signin.html" class="btn btn-teal">Create Account</a>
+          <a href="../pages/login.html" class="btn btn-outline-teal">Sign In</a>
+          <a href="../pages/signin.html" class="btn btn-teal">Create Account</a>
         </div>
       </div>
     </div>
@@ -57,147 +60,82 @@
 
   <main>
 
-    <!-- Care Plans Section -->
-    <section class="py-5">
+    <!-- Services -->
+    <section id="our-services" class="py-5">
       <div class="container">
         <div class="text-center mb-5">
-          <h1 class="h2 fw-bold text-teal">Home Care Plans</h1>
-          <p class="text-muted">
-            Regular nurse visits, lab sample collection, and medication tracking right at home.
-          </p>
+          <h1 class="h2 fw-bold text-teal">Our Services</h1>
+          <p class="text-muted">Professional nursing care for your family, right at your door.</p>
         </div>
 
         <div class="row g-4">
-          <!-- Plan 1 -->
-          <div class="col-12 col-md-4">
-            <div class="card plan-card h-100 shadow-sm">
-              <div class="card-body p-4 text-center d-flex flex-column">
-                <h2 class="h4 fw-bold mb-2">Weekly Follow-Up</h2>
-                <p class="plan-price mb-1">1,200 EGP <span class="fs-6 fw-normal text-muted">/ month</span></p>
-                <p class="text-muted small mb-3">For stable patients needing weekly checkups</p>
 
-                <ul class="list-unstyled plan-list text-start mb-4">
-                  <li>4 home nursing visits per month</li>
-                  <li>Vital signs check (blood pressure &amp; sugar)</li>
-                  <li>Weekly medication schedule setup</li>
-                  <li>Home lab sample collection</li>
-                </ul>
-
-                <a href="#booking" class="btn btn-outline-teal mt-auto w-100">Choose Plan</a>
+          <div class="col-md-6 col-lg-4">
+            <div class="card service-card h-100 shadow-sm border-0">
+              <div class="card-body text-center p-4 d-flex flex-column">
+                <i class="bi bi-house-heart service-icon mb-3" aria-hidden="true"></i>
+                <h3 class="h5 fw-bold">Home Nursing Visits</h3>
+                <p class="text-muted">Regular visits from a qualified nurse who looks after your loved one in the comfort of home.</p>
+                <a href="../pages/login.html" class="btn btn-outline-teal btn-sm mt-auto" aria-label="Book Home Nursing Visits">Book now</a>
               </div>
             </div>
           </div>
 
-          <!-- Plan 2 -->
-          <div class="col-12 col-md-4">
-            <div class="card plan-card-featured h-100 shadow-sm">
-              <div class="card-body p-4 text-center d-flex flex-column">
-                <h2 class="h4 fw-bold text-teal mb-2">Hospital at Home</h2>
-                <p class="plan-price mb-1">2,800 EGP <span class="fs-6 fw-normal text-muted">/ month</span></p>
-                <p class="text-muted small mb-3">Complete care 3 times a week or daily</p>
-
-                <ul class="list-unstyled plan-list text-start mb-4">
-                  <li>12 home nursing visits per month</li>
-                  <li>All periodic lab tests done at home</li>
-                  <li>Injections, IV fluids &amp; medication care</li>
-                  <li>Wound care &amp; regular doctor reports</li>
-                </ul>
-
-                <a href="#booking" class="btn btn-teal mt-auto w-100">Choose Plan</a>
+          <div class="col-md-6 col-lg-4">
+            <div class="card service-card h-100 shadow-sm border-0">
+              <div class="card-body text-center p-4 d-flex flex-column">
+                <i class="bi bi-activity service-icon mb-3" aria-hidden="true"></i>
+                <h3 class="h5 fw-bold">Vital Signs Monitoring</h3>
+                <p class="text-muted">Blood pressure, heart rate, temperature and blood sugar checked and recorded at every visit.</p>
+                <a href="../pages/login.html" class="btn btn-outline-teal btn-sm mt-auto" aria-label="Book Vital Signs Monitoring">Book now</a>
               </div>
             </div>
           </div>
 
-          <!-- Plan 3 -->
-          <div class="col-12 col-md-4">
-            <div class="card plan-card h-100 shadow-sm">
-              <div class="card-body p-4 text-center d-flex flex-column">
-                <h2 class="h4 fw-bold mb-2">Elderly &amp; Full Care</h2>
-                <p class="plan-price mb-1">4,500 EGP <span class="fs-6 fw-normal text-muted">/ month</span></p>
-                <p class="text-muted small mb-3">Daily shifts for seniors &amp; chronic care</p>
-
-                <ul class="list-unstyled plan-list text-start mb-4">
-                  <li>Daily dedicated nurse visits or shifts</li>
-                  <li>Full chronic medication &amp; nutrition care</li>
-                  <li>Monthly comprehensive home lab checkup</li>
-                  <li>24/7 phone support for the family</li>
-                </ul>
-
-                <a href="#booking" class="btn btn-outline-teal mt-auto w-100">Choose Plan</a>
+          <div class="col-md-6 col-lg-4">
+            <div class="card service-card h-100 shadow-sm border-0">
+              <div class="card-body text-center p-4 d-flex flex-column">
+                <i class="bi bi-droplet service-icon mb-3" aria-hidden="true"></i>
+                <h3 class="h5 fw-bold">Lab Sample Collection</h3>
+                <p class="text-muted">Blood and other lab samples are collected at home and delivered safely to the lab.</p>
+                <a href="../pages/login.html" class="btn btn-outline-teal btn-sm mt-auto" aria-label="Book Lab Sample Collection">Book now</a>
               </div>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- Calm Booking & Payment Section -->
-    <section id="booking" class="payment-box py-5">
-      <div class="container">
-        <div class="row justify-content-center">
-          <div class="col-12 col-lg-7">
-            <div class="card border-0 shadow-sm p-4">
-              <h2 class="h4 fw-bold text-center mb-2">Book &amp; Pay</h2>
-              <p class="text-muted text-center small mb-4">
-                Fill in your details below to subscribe to your home care plan.
-              </p>
-
-              <form action="../index.html" method="get" class="row g-3">
-                <div class="col-12 col-md-6">
-                  <label for="patientName" class="form-label">Patient Full Name</label>
-                  <input type="text" id="patientName" name="patientName" class="form-control" placeholder="Enter full name" required>
-                </div>
-
-                <div class="col-12 col-md-6">
-                  <label for="patientPhone" class="form-label">Phone Number</label>
-                  <input type="tel" id="patientPhone" name="patientPhone" class="form-control" placeholder="Enter phone number" required>
-                </div>
-
-                <div class="col-12">
-                  <label for="homeAddress" class="form-label">Home Address</label>
-                  <input type="text" id="homeAddress" name="homeAddress" class="form-control" placeholder="City, street, building number" required>
-                </div>
-
-                <div class="col-12 col-md-6">
-                  <label for="selectedPlan" class="form-label">Select Care Plan</label>
-                  <select id="selectedPlan" name="selectedPlan" class="form-select" required>
-                    <option value="weekly">Weekly Follow-Up (1,200 EGP)</option>
-                    <option value="hospital" selected>Hospital at Home (2,800 EGP)</option>
-                    <option value="elderly">Elderly &amp; Full Care (4,500 EGP)</option>
-                  </select>
-                </div>
-
-                <div class="col-12 col-md-6">
-                  <label for="paymentMethod" class="form-label">Payment Method</label>
-                  <select id="paymentMethod" name="paymentMethod" class="form-select" required>
-                    <option value="card">Credit / Debit Card</option>
-                    <option value="cash">Cash on First Visit</option>
-                  </select>
-                </div>
-
-                <div class="col-12">
-                  <label for="cardNumber" class="form-label">Card Number (Optional if paying cash)</label>
-                  <input type="text" id="cardNumber" name="cardNumber" class="form-control" placeholder="xxxx xxxx xxxx xxxx">
-                </div>
-
-                <div class="col-6">
-                  <label for="cardExpiry" class="form-label">Expiry Date</label>
-                  <input type="text" id="cardExpiry" name="cardExpiry" class="form-control" placeholder="MM / YY">
-                </div>
-
-                <div class="col-6">
-                  <label for="cardCvv" class="form-label">CVV</label>
-                  <input type="password" id="cardCvv" name="cardCvv" class="form-control" placeholder="123">
-                </div>
-
-                <div class="col-12 mt-4">
-                  <button type="submit" class="btn btn-teal w-100 py-2 fw-bold">
-                    Confirm Booking
-                  </button>
-                </div>
-              </form>
+          <div class="col-md-6 col-lg-4">
+            <div class="card service-card h-100 shadow-sm border-0">
+              <div class="card-body text-center p-4 d-flex flex-column">
+                <i class="bi bi-capsule service-icon mb-3" aria-hidden="true"></i>
+                <h3 class="h5 fw-bold">Medication Management</h3>
+                <p class="text-muted">Our nurses organize medicines, give doses on time and keep the family updated.</p>
+                <a href="../pages/login.html" class="btn btn-outline-teal btn-sm mt-auto" aria-label="Book Medication Management">Book now</a>
+              </div>
             </div>
           </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card service-card h-100 shadow-sm border-0">
+              <div class="card-body text-center p-4 d-flex flex-column">
+                <i class="bi bi-bandaid service-icon mb-3" aria-hidden="true"></i>
+                <h3 class="h5 fw-bold">Wound Care &amp; Dressing</h3>
+                <p class="text-muted">Clean and gentle wound dressing after surgery or injury, with follow-up until healed.</p>
+                <a href="../pages/login.html" class="btn btn-outline-teal btn-sm mt-auto" aria-label="Book Wound Care and Dressing">Book now</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card service-card h-100 shadow-sm border-0">
+              <div class="card-body text-center p-4 d-flex flex-column">
+                <i class="bi bi-person-heart service-icon mb-3" aria-hidden="true"></i>
+                <h3 class="h5 fw-bold">Elderly Care</h3>
+                <p class="text-muted">Patient, friendly daily support for older adults, including mobility help and health checks.</p>
+                <a href="../pages/login.html" class="btn btn-outline-teal btn-sm mt-auto" aria-label="Book Elderly Care">Book now</a>
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
@@ -220,10 +158,10 @@
         <div class="col-6 col-md-3">
           <h6 class="text-white fw-bold mb-2">Quick Links</h6>
           <ul class="list-unstyled small mb-0">
-            <li class="mb-1"><a href="index.html">Home</a></li>
-            <li class="mb-1"><a href="pages/services.html">Plans &amp; Pricing</a></li>
-            <li class="mb-1"><a href="pages/login.html">Sign In</a></li>
-            <li><a href="pages/signin.html">Create Account</a></li>
+            <li class="mb-1"><a href="../index.html">Home</a></li>
+            <li class="mb-1"><a href="../pages/services.html">Plans &amp; Pricing</a></li>
+            <li class="mb-1"><a href="../pages/login.html">Sign In</a></li>
+            <li><a href="../pages/signin.html">Create Account</a></li>
           </ul>
         </div>
 
