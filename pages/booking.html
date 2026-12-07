@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Choose a Re3aya nurse, select your home nursing service, pick your preferred date and time slot, and confirm your booking instantly.">
+  <title>Book a Nurse | Re3aya</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="../css/home-style.css">
+  <link rel="stylesheet" href="../css/nurse-booking.css">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "serviceType": "Home Nursing Booking",
+      "provider": {
+        "@type": "MedicalBusiness",
+        "name": "Re3aya Home Nursing Care",
+        "areaServed": "Egypt"
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-3 text-dark" href="../index.html">
+        Re<span class="text-teal">3aya</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3 text-center">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="nurses.html">Nurses</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="Plans &amp; Pricing.html">Plans &amp; Pricing</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="services.html">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="booking.html">Book Visit</a>
+          </li>
+        </ul>
+
+        <div class="d-flex justify-content-center gap-2">
+          <a href="login.html" class="btn btn-outline-teal">Sign In</a>
+          <a href="signin.html" class="btn btn-teal">Create Account</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Breadcrumb Bar -->
+  <div class="booking-breadcrumb-bar py-3">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-0 small">
+          <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+          <li class="breadcrumb-item"><a href="nurses.html">Nurses</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Book Nurse</li>
+        </ol>
+      </nav>
+      <a href="nurses.html" class="btn btn-outline-teal btn-sm">
+        <i class="bi bi-arrow-left me-1" aria-hidden="true"></i>Browse All Nurses
+      </a>
+    </div>
+  </div>
+
+  <main class="py-4 py-md-5">
+    <div class="container">
+
+      <!-- Page Title -->
+      <div class="mb-4">
+        <h1 class="h2 fw-bold text-teal mb-1">Book Your Home Nursing Visit</h1>
+        <p class="text-secondary mb-0">Confirm the nurse, choose your service, and pick an open date &amp; time slot.</p>
+      </div>
+
+      <!-- Status / Warning Alert -->
+      <div id="bookingAlert" class="alert d-none mb-4" role="alert"></div>
+
+      <!-- Confirmation Receipt Section -->
+      <section id="confirmationSection" class="confirmation-card p-4 mb-5 d-none" tabindex="-1" aria-labelledby="confirmationHeading">
+        <div class="d-flex flex-wrap justify-content-between align-items-start gap-3 mb-3">
+          <div class="d-flex align-items-center gap-3">
+            <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center flex-shrink-0" style="width: 50px; height: 50px; font-size: 1.5rem;">
+              <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+            </div>
+            <div>
+              <h2 id="confirmationHeading" class="h4 fw-bold text-success mb-1">Booking Confirmed!</h2>
+              <p class="text-secondary small mb-0">Your home nursing appointment has been saved and reserved.</p>
+            </div>
+          </div>
+          <span id="confirmationRef" class="booking-ref-badge">RE3-000000</span>
+        </div>
+
+        <div id="confirmationDetails" class="row g-3 bg-light rounded-3 p-3 mb-3 small"></div>
+
+        <div class="d-flex flex-wrap gap-2">
+          <button type="button" id="bookAnotherBtn" class="btn btn-teal">
+            <i class="bi bi-calendar-plus me-1" aria-hidden="true"></i>Book Another Visit
+          </button>
+          <a href="nurses.html" class="btn btn-outline-teal">
+            <i class="bi bi-people me-1" aria-hidden="true"></i>Back to Nurses
+          </a>
+        </div>
+      </section>
+
+      <!-- Main 2-Column Booking Layout -->
+      <div class="row g-4 align-items-start">
+
+        <!-- Left Sidebar: Nurse Switcher + Profile Summary -->
+        <aside class="col-12 col-lg-4">
+          <div class="booking-sidebar-sticky d-flex flex-column gap-4">
+
+            <!-- Nurse Switcher -->
+            <div class="nurse-switcher-card p-4">
+              <label for="nurseSelect" class="form-label fw-bold text-teal mb-2">
+                <i class="bi bi-person-badge me-1" aria-hidden="true"></i>Choose Nurse
+              </label>
+              <select id="nurseSelect" class="form-select">
+                <option value="">Loading nurses...</option>
+              </select>
+              <div class="form-text mt-2">Switch between any of our 100 licensed nurses at any time.</div>
+            </div>
+
+            <!-- Selected Nurse Summary -->
+            <div id="nurseSummaryCard" class="booking-summary-card p-4">
+              <p class="text-secondary small mb-0">Loading nurse profile...</p>
+            </div>
+
+          </div>
+        </aside>
+
+        <!-- Right Column: Booking Form -->
+        <section class="col-12 col-lg-8" aria-labelledby="bookingFormHeading">
+          <div class="booking-form-card p-4 p-md-5">
+            <h2 id="bookingFormHeading" class="h4 fw-bold mb-1">Appointment Details</h2>
+            <p class="text-secondary small mb-4">Complete the fields below to reserve your visit slot.</p>
+
+            <form id="bookingForm" novalidate class="row g-3">
+
+              <!-- Service & Date -->
+              <div class="col-12 col-md-7">
+                <label for="serviceSelect" class="form-label fw-medium">Select Service <span class="text-danger">*</span></label>
+                <select id="serviceSelect" name="service" class="form-select" required>
+                  <option value="">Select a nursing service</option>
+                </select>
+                <div class="invalid-feedback">Please choose a service for this visit.</div>
+              </div>
+
+              <div class="col-12 col-md-5">
+                <label for="bookingDate" class="form-label fw-medium">Visit Date <span class="text-danger">*</span></label>
+                <input type="date" id="bookingDate" name="date" class="form-control" required>
+                <div id="bookingDateError" class="invalid-feedback">Please pick today or a future date.</div>
+              </div>
+
+              <!-- Time Slots -->
+              <div class="col-12 mt-3">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                  <label class="form-label fw-medium mb-0">Select Time Slot <span class="text-danger">*</span></label>
+                  <div class="d-flex flex-wrap gap-3 small text-secondary">
+                    <span><span class="slot-legend-dot bg-white border border-secondary"></span>Available</span>
+                    <span><span class="slot-legend-dot" style="background-color: #247C86;"></span>Selected</span>
+                    <span><span class="slot-legend-dot" style="background-color: #DC2626;"></span>Booked</span>
+                  </div>
+                </div>
+
+                <div id="timeSlotsContainer" class="slot-grid" role="group" aria-label="Available time slots"></div>
+                <input type="hidden" id="selectedTimeInput" name="time" value="">
+                <div id="selectedTimeError" class="text-danger small mt-2 d-none">
+                  Please select an available time slot.
+                </div>
+              </div>
+
+              <hr class="my-3">
+
+              <!-- Patient Info -->
+              <div class="col-12 col-md-6">
+                <label for="patientName" class="form-label fw-medium">Patient Full Name <span class="text-danger">*</span></label>
+                <input type="text" id="patientName" name="patientName" class="form-control" placeholder="e.g., Mohamed Ali" minlength="2" required>
+                <div class="invalid-feedback">Please enter the patient's full name (at least 2 characters).</div>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <label for="patientPhone" class="form-label fw-medium">Phone Number <span class="text-danger">*</span></label>
+                <input type="tel" id="patientPhone" name="patientPhone" class="form-control" placeholder="+20 100 000 0000" required>
+                <div class="invalid-feedback">Please enter a valid contact phone number (at least 8 digits).</div>
+              </div>
+
+              <div class="col-12">
+                <label for="patientAddress" class="form-label fw-medium">Home Address <span class="text-danger">*</span></label>
+                <input type="text" id="patientAddress" name="patientAddress" class="form-control" placeholder="District, street name, building &amp; apartment number" minlength="5" required>
+                <div class="invalid-feedback">Please enter the full home visit address (at least 5 characters).</div>
+              </div>
+
+              <div class="col-12">
+                <label for="bookingNotes" class="form-label fw-medium">Medical Notes <span class="text-secondary fw-normal">(Optional)</span></label>
+                <textarea id="bookingNotes" name="notes" class="form-control" rows="2" placeholder="Any symptoms, prescriptions, or special instructions for the nurse..."></textarea>
+              </div>
+
+              <!-- Live Cost & Summary Strip -->
+              <div class="col-12 mt-3">
+                <div id="bookingSummaryStrip" class="booking-summary-strip d-flex flex-wrap justify-content-between align-items-center gap-2">
+                  <div>
+                    <div class="small text-secondary">Selected Appointment</div>
+                    <div id="summarySelectionText" class="fw-semibold text-dark">Choose a nurse, date, and time slot</div>
+                  </div>
+                  <div class="text-md-end">
+                    <div class="small text-secondary">Estimated Visit Fee</div>
+                    <div id="summaryPriceText" class="h5 fw-bold text-teal mb-0">-- EGP</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Submit -->
+              <div class="col-12 mt-3">
+                <button type="submit" id="confirmBookingBtn" class="btn btn-teal btn-lg w-100 fw-bold">
+                  <i class="bi bi-calendar2-check me-2" aria-hidden="true"></i>Confirm Booking
+                </button>
+              </div>
+
+            </form>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Saved Bookings Section -->
+      <section id="myBookingsSection" class="mt-5" aria-labelledby="myBookingsHeading">
+        <div class="my-bookings-card p-4">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+            <div class="d-flex align-items-center gap-2">
+              <h2 id="myBookingsHeading" class="h4 fw-bold text-teal mb-0">My Bookings</h2>
+              <span id="bookingsCountBadge" class="badge rounded-pill text-bg-secondary">0</span>
+            </div>
+            <span class="small text-secondary">Saved locally on this browser to prevent double-booking</span>
+          </div>
+
+          <div id="myBookingsEmpty" class="text-center py-4 text-secondary">
+            <i class="bi bi-calendar-x fs-2 d-block mb-2 text-teal" aria-hidden="true"></i>
+            <p class="mb-0">You have no active bookings yet. Reserve a time slot above to see it here.</p>
+          </div>
+
+          <div id="myBookingsList" class="d-flex flex-column gap-3"></div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Simple Footer -->
+  <footer id="contact" class="footer text-light py-4">
+    <div class="container">
+      <div class="row g-4 text-center text-md-start">
+        <div class="col-12 col-md-5">
+          <h4 class="fw-bold text-white mb-2">Re3aya</h4>
+          <p class="text-secondary small mb-0">
+            Trusted home nursing care,
+            <br>regular medical follow-ups,
+            <br>and lab testing at your doorstep.
+          </p>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <h6 class="text-white fw-bold mb-2">Quick Links</h6>
+          <ul class="list-unstyled small mb-0">
+            <li class="mb-1"><a href="../index.html">Home</a></li>
+            <li class="mb-1"><a href="nurses.html">Nurses</a></li>
+            <li class="mb-1"><a href="Plans &amp; Pricing.html">Plans &amp; Pricing</a></li>
+            <li class="mb-1"><a href="services.html">Services</a></li>
+            <li><a href="booking.html">Book Visit</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4">
+          <h6 class="text-white fw-bold mb-2">Contact Us</h6>
+          <p class="text-secondary small mb-1">Email: support@re3aya.com</p>
+          <p class="text-secondary small mb-1">Phone: +20 123 456 7890</p>
+          <p class="text-secondary small mb-0">Cairo, Egypt</p>
+        </div>
+      </div>
+
+      <hr class="border-secondary my-3">
+      <p class="text-center text-secondary small mb-0">&copy; 2026 Re3aya. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/booking.js" defer></script>
+</body>
+</html>
