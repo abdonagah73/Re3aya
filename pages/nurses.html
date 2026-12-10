@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find Licensed Home Nurses · Re3aya</title>
+  <meta name="description" content="Browse 36 verified male and female home-care nurses on Re3aya. Filter by specialty, gender, experience, and availability, then book online.">
+
+  <!-- Open Graph (WhatsApp, Facebook, LinkedIn) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Re3aya">
+  <meta property="og:title" content="Find Licensed Home Nurses · Re3aya">
+  <meta property="og:description" content="Browse 36 verified male and female home-care nurses on Re3aya. Filter by specialty, gender, experience, and availability, then book online.">
+  <meta property="og:image" content="https://abdonagah73.github.io/nurse-web/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://abdonagah73.github.io/nurse-web/pages/nurses.html">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Find Licensed Home Nurses · Re3aya">
+  <meta name="twitter:description" content="Browse 36 verified male and female home-care nurses on Re3aya. Filter by specialty, gender, experience, and availability, then book online.">
+  <meta name="twitter:image" content="https://abdonagah73.github.io/nurse-web/img/og-image.jpg">
+
+  <!-- Favicon & Apple Touch Icon -->
+  <link rel="icon" type="image/png" href="../img/favicon.png">
+  <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="../css/home-style.css">
+  <link rel="stylesheet" href="../css/nurse-booking.css">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalBusiness",
+      "name": "Re3aya Home Nursing Care",
+      "description": "Trusted directory of licensed male and female home-care nurses across Egypt for home visits, vitals monitoring, lab collection, wound care, and elderly support.",
+      "areaServed": "Egypt",
+      "mainEntity": {
+        "@type": "ItemList",
+        "name": "Re3aya Licensed Nurses Directory",
+        "numberOfItems": 36
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-3 text-dark" href="../index.html">
+        Re<span class="text-teal">3aya</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3 text-center">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="nurses.html">Nurses</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="plans.html">Plans &amp; Pricing</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="services.html">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="booking.html">Book Visit</a>
+          </li>
+        </ul>
+
+        <div id="authLinks" class="d-flex justify-content-center gap-2">
+          <a href="login.html" class="btn btn-outline-teal">Sign In</a>
+          <a href="signin.html" class="btn btn-teal">Create Account</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- Header Hero -->
+    <header class="booking-hero">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-lg-8">
+            <h1 class="display-6 fw-bold mb-2">Find &amp; Book Trusted Home Nurses</h1>
+            <p class="mb-0 text-white-50 fs-6" style="max-width: 650px;">
+              Explore verified male and female nurses, review years of experience, specialties, and contact details, then schedule your home care visit in minutes.
+            </p>
+          </div>
+          <div class="col-12 col-lg-4 d-flex flex-wrap gap-2 justify-content-lg-end">
+            <span class="hero-stat-pill">
+              <i class="bi bi-people-fill" aria-hidden="true"></i>
+              <span id="totalNursesCount">36</span> Licensed Nurses
+            </span>
+            <span class="hero-stat-pill">
+              <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+              <span id="availableNursesCount">--</span> Available Now
+            </span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Directory Controls & Results -->
+    <section id="directorySection" class="py-5">
+      <div class="container">
+
+        <!-- Filter Panel -->
+        <div class="filter-panel p-3 p-md-4 mb-4">
+          <div class="row g-3 align-items-end">
+            <div class="col-12 col-lg-4">
+              <label for="searchInput" class="form-label fw-medium small text-secondary mb-1">Search Nurse</label>
+              <div class="input-group">
+                <span class="input-group-text bg-white border-end-0 text-secondary">
+                  <i class="bi bi-search" aria-hidden="true"></i>
+                </span>
+                <input
+                  type="search"
+                  id="searchInput"
+                  class="form-control border-start-0 ps-0"
+                  placeholder="Name, specialty, city, or phone..."
+                  autocomplete="off"
+                >
+              </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2">
+              <label for="genderFilter" class="form-label fw-medium small text-secondary mb-1">Gender</label>
+              <select id="genderFilter" class="form-select">
+                <option value="all">All Genders</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+              </select>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <label for="serviceFilter" class="form-label fw-medium small text-secondary mb-1">Service / Specialty</label>
+              <select id="serviceFilter" class="form-select">
+                <option value="all">All Services</option>
+                <option value="Home Nursing Visits">Home Nursing Visits</option>
+                <option value="Vital Signs Monitoring">Vital Signs Monitoring</option>
+                <option value="Lab Sample Collection">Lab Sample Collection</option>
+                <option value="Medication Management">Medication Management</option>
+                <option value="Wound Care & Dressing">Wound Care &amp; Dressing</option>
+                <option value="Elderly Care">Elderly Care</option>
+              </select>
+            </div>
+
+            <div class="col-12 col-md-4 col-lg-3">
+              <label for="sortSelect" class="form-label fw-medium small text-secondary mb-1">Sort By</label>
+              <select id="sortSelect" class="form-select">
+                <option value="recommended">Recommended</option>
+                <option value="experience">Most Experienced</option>
+                <option value="rating">Highest Rated</option>
+                <option value="price-asc">Lowest Price</option>
+                <option value="age-asc">Youngest First</option>
+              </select>
+            </div>
+
+            <div class="col-12 d-flex flex-wrap justify-content-between align-items-center gap-3 pt-2 border-top mt-3">
+              <div class="d-flex flex-wrap align-items-center gap-3">
+                <div class="form-check form-switch mb-0">
+                  <input class="form-check-input" type="checkbox" role="switch" id="availableOnlyCheck">
+                  <label class="form-check-label fw-medium small" for="availableOnlyCheck">Available only</label>
+                </div>
+                <p id="resultsSummary" class="mb-0 small text-secondary" aria-live="polite">Loading nurses...</p>
+              </div>
+
+              <button type="button" id="resetFiltersBtn" class="btn btn-outline-teal btn-sm">
+                <i class="bi bi-arrow-counterclockwise me-1" aria-hidden="true"></i>Reset Filters
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Status / Error Alert -->
+        <div id="statusAlert" class="alert alert-danger d-none" role="alert"></div>
+
+        <!-- Nurses Grid -->
+        <div id="nursesGrid" class="row g-4" aria-live="polite">
+          <!-- Initial Loading Skeletons -->
+          <div class="col-12 col-md-6 col-xl-4">
+            <div class="skeleton-card d-flex flex-column gap-3">
+              <div class="d-flex align-items-center gap-3">
+                <div class="skeleton-circle flex-shrink-0"></div>
+                <div class="flex-grow-1 d-flex flex-column gap-2">
+                  <div class="skeleton-line w-75"></div>
+                  <div class="skeleton-line w-50"></div>
+                </div>
+              </div>
+              <div class="skeleton-line w-100"></div>
+              <div class="skeleton-line w-75"></div>
+              <div class="skeleton-line w-100 mt-auto" style="height: 38px;"></div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-xl-4">
+            <div class="skeleton-card d-flex flex-column gap-3">
+              <div class="d-flex align-items-center gap-3">
+                <div class="skeleton-circle flex-shrink-0"></div>
+                <div class="flex-grow-1 d-flex flex-column gap-2">
+                  <div class="skeleton-line w-75"></div>
+                  <div class="skeleton-line w-50"></div>
+                </div>
+              </div>
+              <div class="skeleton-line w-100"></div>
+              <div class="skeleton-line w-75"></div>
+              <div class="skeleton-line w-100 mt-auto" style="height: 38px;"></div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-xl-4">
+            <div class="skeleton-card d-flex flex-column gap-3">
+              <div class="d-flex align-items-center gap-3">
+                <div class="skeleton-circle flex-shrink-0"></div>
+                <div class="flex-grow-1 d-flex flex-column gap-2">
+                  <div class="skeleton-line w-75"></div>
+                  <div class="skeleton-line w-50"></div>
+                </div>
+              </div>
+              <div class="skeleton-line w-100"></div>
+              <div class="skeleton-line w-75"></div>
+              <div class="skeleton-line w-100 mt-auto" style="height: 38px;"></div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-xl-4">
+            <div class="skeleton-card d-flex flex-column gap-3">
+              <div class="d-flex align-items-center gap-3">
+                <div class="skeleton-circle flex-shrink-0"></div>
+                <div class="flex-grow-1 d-flex flex-column gap-2">
+                  <div class="skeleton-line w-75"></div>
+                  <div class="skeleton-line w-50"></div>
+                </div>
+              </div>
+              <div class="skeleton-line w-100"></div>
+              <div class="skeleton-line w-75"></div>
+              <div class="skeleton-line w-100 mt-auto" style="height: 38px;"></div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-xl-4">
+            <div class="skeleton-card d-flex flex-column gap-3">
+              <div class="d-flex align-items-center gap-3">
+                <div class="skeleton-circle flex-shrink-0"></div>
+                <div class="flex-grow-1 d-flex flex-column gap-2">
+                  <div class="skeleton-line w-75"></div>
+                  <div class="skeleton-line w-50"></div>
+                </div>
+              </div>
+              <div class="skeleton-line w-100"></div>
+              <div class="skeleton-line w-75"></div>
+              <div class="skeleton-line w-100 mt-auto" style="height: 38px;"></div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-xl-4">
+            <div class="skeleton-card d-flex flex-column gap-3">
+              <div class="d-flex align-items-center gap-3">
+                <div class="skeleton-circle flex-shrink-0"></div>
+                <div class="flex-grow-1 d-flex flex-column gap-2">
+                  <div class="skeleton-line w-75"></div>
+                  <div class="skeleton-line w-50"></div>
+                </div>
+              </div>
+              <div class="skeleton-line w-100"></div>
+              <div class="skeleton-line w-75"></div>
+              <div class="skeleton-line w-100 mt-auto" style="height: 38px;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Empty State -->
+        <div id="emptyState" class="text-center py-5 d-none">
+          <div class="mb-3 text-teal" style="font-size: 2.75rem;">
+            <i class="bi bi-search" aria-hidden="true"></i>
+          </div>
+          <h2 class="h4 fw-bold mb-2">No nurses match your filters</h2>
+          <p class="text-secondary mb-3">Try clearing your search or selecting a different specialty or gender filter.</p>
+          <button type="button" id="emptyResetBtn" class="btn btn-teal px-4">Reset All Filters</button>
+        </div>
+
+        <!-- Pagination -->
+        <nav id="paginationNav" class="mt-5 d-flex justify-content-center" aria-label="Nurses pagination">
+          <ul id="paginationList" class="pagination pagination-md flex-wrap justify-content-center mb-0"></ul>
+        </nav>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Simple Footer -->
+  <footer id="contact" class="footer text-light py-4">
+    <div class="container">
+      <div class="row g-4 text-center text-md-start">
+        <div class="col-12 col-md-5">
+          <h4 class="fw-bold text-white mb-2">Re3aya</h4>
+          <p class="text-secondary small mb-0">
+            Trusted home nursing care,
+            <br>regular medical follow-ups,
+            <br>and lab testing at your doorstep.
+          </p>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <h6 class="text-white fw-bold mb-2">Quick Links</h6>
+          <ul class="list-unstyled small mb-0">
+            <li class="mb-1"><a href="../index.html">Home</a></li>
+            <li class="mb-1"><a href="nurses.html">Nurses</a></li>
+            <li class="mb-1"><a href="plans.html">Plans &amp; Pricing</a></li>
+            <li class="mb-1"><a href="services.html">Services</a></li>
+            <li><a href="booking.html">Book Visit</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4">
+          <h6 class="text-white fw-bold mb-2">Contact Us</h6>
+          <p class="text-secondary small mb-1">Email: support@re3aya.com</p>
+          <p class="text-secondary small mb-1">Phone: +20 123 456 7890</p>
+          <p class="text-secondary small mb-0">Cairo, Egypt</p>
+        </div>
+      </div>
+
+      <hr class="border-secondary my-3">
+      <p class="text-center text-secondary small mb-0">&copy; 2026 Re3aya. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/nurses.js" defer></script>
+  <script src="../js/auth.js"></script>
+</body>
+</html>

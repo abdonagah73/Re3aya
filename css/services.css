@@ -1,30 +1,41 @@
-/* Services & Payment Page Styling */
+/* Re3aya - services page styles */
 
-.plan-card {
-  border: 1px solid #DCECEB;
+:root {
+  --teal: #247C86;
 }
 
-.plan-card-featured {
-  border: 2px solid #247C86;
-  background-color: #F9FDFD;
+body {
+  background-color: #F7FAFA;
+  color: #333333;
 }
 
-.plan-price {
-  font-size: 1.6rem;
-  font-weight: 700;
-  color: #163B46;
+/* Brand colors (same as the home page) */
+.text-teal {
+  color: var(--teal);
 }
 
-.plan-list li {
-  padding: 8px 0;
-  border-bottom: 1px solid #EEEEEE;
-  color: #555555;
+.btn-outline-teal {
+  color: var(--teal);
+  border: 1px solid var(--teal);
+  background-color: transparent;
 }
 
-.plan-list li:last-child {
-  border-bottom: none;
+.btn-outline-teal:hover {
+  background-color: var(--teal);
+  color: #ffffff;
 }
 
-.payment-box {
-  background-color: #EAF6F5;
+/* Service cards */
+.service-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.12) !important;
+}
+
+.service-icon {
+  font-size: 2.5rem;
+  color: var(--teal);
 }

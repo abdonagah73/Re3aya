@@ -1,0 +1,1415 @@
+[
+  {
+    "id": 1,
+    "name": "Mariam Ahmed",
+    "gender": "Female",
+    "age": 29,
+    "email": "emily.johnson@x.dummyjson.com",
+    "phone": "+81 965-431-3024",
+    "university": "University of Wisconsin--Madison",
+    "photo": "../img/nurses/female/1. Mariam Ahmed.webp",
+    "experienceYears": 2,
+    "specialty": "Home Nursing Visits",
+    "services": [
+      "Home Nursing Visits",
+      "Vital Signs Monitoring"
+    ],
+    "bio": "Licensed home nursing visits nurse (University of Wisconsin--Madison) with 2 years of experience delivering compassionate home healthcare.",
+    "city": "Cairo",
+    "pricePerVisit": 250,
+    "rating": 4.5,
+    "reviewsCount": 18,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "timeSlots": [
+      "09:00 AM",
+      "11:00 AM",
+      "01:00 PM",
+      "03:00 PM",
+      "05:00 PM",
+      "07:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 2,
+    "name": "Fatma Mohamed",
+    "gender": "Female",
+    "age": 36,
+    "email": "michael.williams@x.dummyjson.com",
+    "phone": "+49 258-627-6644",
+    "university": "Ohio State University",
+    "photo": "../img/nurses/female/2. Fatma Mohamed.webp",
+    "experienceYears": 3,
+    "specialty": "Vital Signs Monitoring",
+    "services": [
+      "Vital Signs Monitoring",
+      "Medication Management",
+      "Elderly Care"
+    ],
+    "bio": "Licensed vital signs monitoring nurse (Ohio State University) with 3 years of experience delivering compassionate home healthcare.",
+    "city": "Giza",
+    "pricePerVisit": 300,
+    "rating": 4.6,
+    "reviewsCount": 25,
+    "available": true,
+    "availableDays": [
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "timeSlots": [
+      "08:30 AM",
+      "10:30 AM",
+      "12:30 PM",
+      "02:30 PM",
+      "04:30 PM",
+      "06:30 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 3,
+    "name": "Salma Hassan",
+    "gender": "Female",
+    "age": 43,
+    "email": "sophia.brown@x.dummyjson.com",
+    "phone": "+81 210-652-2785",
+    "university": "Pepperdine University",
+    "photo": "../img/nurses/female/3. Salma Hassan.webp",
+    "experienceYears": 4,
+    "specialty": "Lab Sample Collection",
+    "services": [
+      "Lab Sample Collection",
+      "Home Nursing Visits"
+    ],
+    "bio": "Licensed lab sample collection nurse (Pepperdine University) with 4 years of experience delivering compassionate home healthcare.",
+    "city": "Alexandria",
+    "pricePerVisit": 350,
+    "rating": 4.7,
+    "reviewsCount": 32,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Sun",
+      "Mon",
+      "Wed",
+      "Thu"
+    ],
+    "timeSlots": [
+      "10:00 AM",
+      "12:00 PM",
+      "02:00 PM",
+      "04:00 PM",
+      "06:00 PM",
+      "08:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 4,
+    "name": "Nourhan Ali",
+    "gender": "Female",
+    "age": 46,
+    "email": "james.davis@x.dummyjson.com",
+    "phone": "+49 614-958-9364",
+    "university": "University of Southern California",
+    "photo": "../img/nurses/female/4. Nourhan Ali.webp",
+    "experienceYears": 5,
+    "specialty": "Medication Management",
+    "services": [
+      "Medication Management",
+      "Home Nursing Visits",
+      "Vital Signs Monitoring"
+    ],
+    "bio": "Licensed medication management nurse (University of Southern California) with 5 years of experience delivering compassionate home healthcare.",
+    "city": "New Cairo",
+    "pricePerVisit": 400,
+    "rating": 4.8,
+    "reviewsCount": 39,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "timeSlots": [
+      "09:00 AM",
+      "11:00 AM",
+      "01:00 PM",
+      "03:00 PM",
+      "05:00 PM",
+      "07:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 5,
+    "name": "Aya Mahmoud",
+    "gender": "Female",
+    "age": 31,
+    "email": "emma.miller@x.dummyjson.com",
+    "phone": "+91 759-776-1614",
+    "university": "Northeastern University",
+    "photo": "../img/nurses/female/5. Aya Mahmoud.webp",
+    "experienceYears": 6,
+    "specialty": "Wound Care & Dressing",
+    "services": [
+      "Wound Care & Dressing",
+      "Home Nursing Visits"
+    ],
+    "bio": "Licensed wound care & dressing nurse (Northeastern University) with 6 years of experience delivering compassionate home healthcare.",
+    "city": "Sheikh Zayed",
+    "pricePerVisit": 450,
+    "rating": 4.9,
+    "reviewsCount": 46,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "timeSlots": [
+      "08:30 AM",
+      "10:30 AM",
+      "12:30 PM",
+      "02:30 PM",
+      "04:30 PM",
+      "06:30 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 6,
+    "name": "Esraa Ibrahim",
+    "gender": "Female",
+    "age": 23,
+    "email": "olivia.wilson@x.dummyjson.com",
+    "phone": "+91 607-295-6448",
+    "university": "University of North Carolina--Chapel Hill",
+    "photo": "../img/nurses/female/6. Esraa Ibrahim.webp",
+    "experienceYears": 2,
+    "specialty": "Elderly Care",
+    "services": [
+      "Elderly Care",
+      "Medication Management",
+      "Vital Signs Monitoring"
+    ],
+    "bio": "Licensed elderly care nurse (University of North Carolina--Chapel Hill) with 2 years of experience delivering compassionate home healthcare.",
+    "city": "Maadi",
+    "pricePerVisit": 500,
+    "rating": 4.5,
+    "reviewsCount": 53,
+    "available": false,
+    "availableDays": [
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "timeSlots": [
+      "10:00 AM",
+      "12:00 PM",
+      "02:00 PM",
+      "04:00 PM",
+      "06:00 PM",
+      "08:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 7,
+    "name": "Menna Adel",
+    "gender": "Female",
+    "age": 39,
+    "email": "alexander.jones@x.dummyjson.com",
+    "phone": "+61 260-824-4986",
+    "university": "University of Illinois--Urbana-Champaign",
+    "photo": "../img/nurses/female/7. Menna Adel.webp",
+    "experienceYears": 8,
+    "specialty": "Home Nursing Visits",
+    "services": [
+      "Home Nursing Visits",
+      "Vital Signs Monitoring"
+    ],
+    "bio": "Licensed home nursing visits nurse (University of Illinois--Urbana-Champaign) with 8 years of experience delivering compassionate home healthcare.",
+    "city": "Heliopolis",
+    "pricePerVisit": 550,
+    "rating": 4.6,
+    "reviewsCount": 60,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Sun",
+      "Mon",
+      "Wed",
+      "Thu"
+    ],
+    "timeSlots": [
+      "09:00 AM",
+      "11:00 AM",
+      "01:00 PM",
+      "03:00 PM",
+      "05:00 PM",
+      "07:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 8,
+    "name": "Habiba Mostafa",
+    "gender": "Female",
+    "age": 28,
+    "email": "ava.taylor@x.dummyjson.com",
+    "phone": "+1 458-853-7877",
+    "university": "University of Wisconsin--Madison",
+    "photo": "../img/nurses/female/8. Habiba Mostafa.webp",
+    "experienceYears": 7,
+    "specialty": "Vital Signs Monitoring",
+    "services": [
+      "Vital Signs Monitoring",
+      "Medication Management",
+      "Elderly Care"
+    ],
+    "bio": "Licensed vital signs monitoring nurse (University of Wisconsin--Madison) with 7 years of experience delivering compassionate home healthcare.",
+    "city": "Nasr City",
+    "pricePerVisit": 250,
+    "rating": 4.7,
+    "reviewsCount": 67,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "timeSlots": [
+      "08:30 AM",
+      "10:30 AM",
+      "12:30 PM",
+      "02:30 PM",
+      "04:30 PM",
+      "06:30 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 9,
+    "name": "Nada Samir",
+    "gender": "Female",
+    "age": 34,
+    "email": "ethan.martinez@x.dummyjson.com",
+    "phone": "+92 933-608-5081",
+    "university": "Syracuse University",
+    "photo": "../img/nurses/female/9. Nada Samir.webp",
+    "experienceYears": 10,
+    "specialty": "Lab Sample Collection",
+    "services": [
+      "Lab Sample Collection",
+      "Home Nursing Visits"
+    ],
+    "bio": "Licensed lab sample collection nurse (Syracuse University) with 10 years of experience delivering compassionate home healthcare.",
+    "city": "Cairo",
+    "pricePerVisit": 300,
+    "rating": 4.8,
+    "reviewsCount": 74,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "timeSlots": [
+      "10:00 AM",
+      "12:00 PM",
+      "02:00 PM",
+      "04:00 PM",
+      "06:00 PM",
+      "08:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 10,
+    "name": "Reem Khaled",
+    "gender": "Female",
+    "age": 32,
+    "email": "isabella.anderson@x.dummyjson.com",
+    "phone": "+49 770-658-4885",
+    "university": "California Institute of Technology (Caltech)",
+    "photo": "../img/nurses/female/10. Reem Khaled.webp",
+    "experienceYears": 11,
+    "specialty": "Medication Management",
+    "services": [
+      "Medication Management",
+      "Home Nursing Visits",
+      "Vital Signs Monitoring"
+    ],
+    "bio": "Licensed medication management nurse (California Institute of Technology (Caltech)) with 11 years of experience delivering compassionate home healthcare.",
+    "city": "Giza",
+    "pricePerVisit": 350,
+    "rating": 4.9,
+    "reviewsCount": 81,
+    "available": true,
+    "availableDays": [
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "timeSlots": [
+      "09:00 AM",
+      "11:00 AM",
+      "01:00 PM",
+      "03:00 PM",
+      "05:00 PM",
+      "07:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 11,
+    "name": "Sarah Tarek",
+    "gender": "Female",
+    "age": 30,
+    "email": "liam.garcia@x.dummyjson.com",
+    "phone": "+92 870-217-6201",
+    "university": "Ohio State University",
+    "photo": "../img/nurses/female/11. Sarah Tarek.webp",
+    "experienceYears": 9,
+    "specialty": "Wound Care & Dressing",
+    "services": [
+      "Wound Care & Dressing",
+      "Home Nursing Visits"
+    ],
+    "bio": "Licensed wound care & dressing nurse (Ohio State University) with 9 years of experience delivering compassionate home healthcare.",
+    "city": "Alexandria",
+    "pricePerVisit": 400,
+    "rating": 4.5,
+    "reviewsCount": 88,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Sun",
+      "Mon",
+      "Wed",
+      "Thu"
+    ],
+    "timeSlots": [
+      "08:30 AM",
+      "10:30 AM",
+      "12:30 PM",
+      "02:30 PM",
+      "04:30 PM",
+      "06:30 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 12,
+    "name": "Yasmine Ashraf",
+    "gender": "Female",
+    "age": 25,
+    "email": "mia.rodriguez@x.dummyjson.com",
+    "phone": "+49 989-461-8403",
+    "university": "William & Mary",
+    "photo": "../img/nurses/female/12. Yasmine Ashraf.webp",
+    "experienceYears": 4,
+    "specialty": "Elderly Care",
+    "services": [
+      "Elderly Care",
+      "Medication Management",
+      "Vital Signs Monitoring"
+    ],
+    "bio": "Licensed elderly care nurse (William & Mary) with 4 years of experience delivering compassionate home healthcare.",
+    "city": "New Cairo",
+    "pricePerVisit": 450,
+    "rating": 4.6,
+    "reviewsCount": 95,
+    "available": false,
+    "availableDays": [
+      "Sat",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "timeSlots": [
+      "10:00 AM",
+      "12:00 PM",
+      "02:00 PM",
+      "04:00 PM",
+      "06:00 PM",
+      "08:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 13,
+    "name": "Hagar Fathy",
+    "gender": "Female",
+    "age": 41,
+    "email": "noah.hernandez@x.dummyjson.com",
+    "phone": "+49 393-605-6968",
+    "university": "New York University (NYU)",
+    "photo": "../img/nurses/female/13. Hagar Fathy.webp",
+    "experienceYears": 2,
+    "specialty": "Home Nursing Visits",
+    "services": [
+      "Home Nursing Visits",
+      "Vital Signs Monitoring"
+    ],
+    "bio": "Licensed home nursing visits nurse (New York University (NYU)) with 2 years of experience delivering compassionate home healthcare.",
+    "city": "Sheikh Zayed",
+    "pricePerVisit": 500,
+    "rating": 4.7,
+    "reviewsCount": 102,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "timeSlots": [
+      "09:00 AM",
+      "11:00 AM",
+      "01:00 PM",
+      "03:00 PM",
+      "05:00 PM",
+      "07:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 14,
+    "name": "Donia Gamal",
+    "gender": "Female",
+    "age": 37,
+    "email": "charlotte.lopez@x.dummyjson.com",
+    "phone": "+44 373-953-5028",
+    "university": "Northeastern University",
+    "photo": "../img/nurses/female/14. Donia Gamal.webp",
+    "experienceYears": 3,
+    "specialty": "Vital Signs Monitoring",
+    "services": [
+      "Vital Signs Monitoring",
+      "Medication Management",
+      "Elderly Care"
+    ],
+    "bio": "Licensed vital signs monitoring nurse (Northeastern University) with 3 years of experience delivering compassionate home healthcare.",
+    "city": "Maadi",
+    "pricePerVisit": 550,
+    "rating": 4.8,
+    "reviewsCount": 24,
+    "available": true,
+    "availableDays": [
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "timeSlots": [
+      "08:30 AM",
+      "10:30 AM",
+      "12:30 PM",
+      "02:30 PM",
+      "04:30 PM",
+      "06:30 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 15,
+    "name": "Farah Essam",
+    "gender": "Female",
+    "age": 33,
+    "email": "william.gonzalez@x.dummyjson.com",
+    "phone": "+81 905-252-7319",
+    "university": "Tufts University",
+    "photo": "../img/nurses/female/15. Farah Essam.webp",
+    "experienceYears": 4,
+    "specialty": "Lab Sample Collection",
+    "services": [
+      "Lab Sample Collection",
+      "Home Nursing Visits"
+    ],
+    "bio": "Licensed lab sample collection nurse (Tufts University) with 4 years of experience delivering compassionate home healthcare.",
+    "city": "Heliopolis",
+    "pricePerVisit": 250,
+    "rating": 4.9,
+    "reviewsCount": 31,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Sun",
+      "Mon",
+      "Wed",
+      "Thu"
+    ],
+    "timeSlots": [
+      "10:00 AM",
+      "12:00 PM",
+      "02:00 PM",
+      "04:00 PM",
+      "06:00 PM",
+      "08:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 16,
+    "name": "Tala Esam",
+    "gender": "Female",
+    "age": 26,
+    "email": "avery.perez@x.dummyjson.com",
+    "phone": "+61 731-431-3457",
+    "university": "Harvard University",
+    "photo": "../img/nurses/female/16.Tala Esam.webp",
+    "experienceYears": 5,
+    "specialty": "Medication Management",
+    "services": [
+      "Medication Management",
+      "Home Nursing Visits",
+      "Vital Signs Monitoring"
+    ],
+    "bio": "Licensed medication management nurse (Harvard University) with 5 years of experience delivering compassionate home healthcare.",
+    "city": "Nasr City",
+    "pricePerVisit": 300,
+    "rating": 4.5,
+    "reviewsCount": 38,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "timeSlots": [
+      "09:00 AM",
+      "11:00 AM",
+      "01:00 PM",
+      "03:00 PM",
+      "05:00 PM",
+      "07:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 17,
+    "name": "Ahmed Mohamed",
+    "gender": "Male",
+    "age": 38,
+    "email": "evelyn.sanchez@x.dummyjson.com",
+    "phone": "+1 623-880-6871",
+    "university": "Washington University in St. Louis",
+    "photo": "../img/nurses/male/1. Ahmed Mohamed.webp",
+    "experienceYears": 6,
+    "specialty": "Wound Care & Dressing",
+    "services": [
+      "Wound Care & Dressing",
+      "Home Nursing Visits"
+    ],
+    "bio": "Licensed wound care & dressing nurse (Washington University in St. Louis) with 6 years of experience delivering compassionate home healthcare.",
+    "city": "Cairo",
+    "pricePerVisit": 350,
+    "rating": 4.6,
+    "reviewsCount": 45,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "timeSlots": [
+      "08:30 AM",
+      "10:30 AM",
+      "12:30 PM",
+      "02:30 PM",
+      "04:30 PM",
+      "06:30 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 18,
+    "name": "Mahmoud Ali",
+    "gender": "Male",
+    "age": 32,
+    "email": "logan.torres@x.dummyjson.com",
+    "phone": "+81 507-434-8733",
+    "university": "University of Illinois--Urbana-Champaign",
+    "photo": "../img/nurses/male/2. Mahmoud Ali.webp",
+    "experienceYears": 7,
+    "specialty": "Elderly Care",
+    "services": [
+      "Elderly Care",
+      "Medication Management",
+      "Vital Signs Monitoring"
+    ],
+    "bio": "Licensed elderly care nurse (University of Illinois--Urbana-Champaign) with 7 years of experience delivering compassionate home healthcare.",
+    "city": "Giza",
+    "pricePerVisit": 400,
+    "rating": 4.7,
+    "reviewsCount": 52,
+    "available": false,
+    "availableDays": [
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "timeSlots": [
+      "10:00 AM",
+      "12:00 PM",
+      "02:00 PM",
+      "04:00 PM",
+      "06:00 PM",
+      "08:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 19,
+    "name": "Omar Hassan",
+    "gender": "Male",
+    "age": 29,
+    "email": "abigail.rivera@x.dummyjson.com",
+    "phone": "+91 228-363-7806",
+    "university": "California Institute of Technology (Caltech)",
+    "photo": "../img/nurses/male/3. Omar Hassan.webp",
+    "experienceYears": 8,
+    "specialty": "Home Nursing Visits",
+    "services": [
+      "Home Nursing Visits",
+      "Vital Signs Monitoring"
+    ],
+    "bio": "Licensed home nursing visits nurse (California Institute of Technology (Caltech)) with 8 years of experience delivering compassionate home healthcare.",
+    "city": "Alexandria",
+    "pricePerVisit": 450,
+    "rating": 4.8,
+    "reviewsCount": 59,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Sun",
+      "Mon",
+      "Wed",
+      "Thu"
+    ],
+    "timeSlots": [
+      "09:00 AM",
+      "11:00 AM",
+      "01:00 PM",
+      "03:00 PM",
+      "05:00 PM",
+      "07:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 20,
+    "name": "Mostafa Ibrahim",
+    "gender": "Male",
+    "age": 35,
+    "email": "jackson.evans@x.dummyjson.com",
+    "phone": "+44 468-628-6686",
+    "university": "Ohio State University",
+    "photo": "../img/nurses/male/4. Mostafa Ibrahim.webp",
+    "experienceYears": 9,
+    "specialty": "Vital Signs Monitoring",
+    "services": [
+      "Vital Signs Monitoring",
+      "Medication Management",
+      "Elderly Care"
+    ],
+    "bio": "Licensed vital signs monitoring nurse (Ohio State University) with 9 years of experience delivering compassionate home healthcare.",
+    "city": "New Cairo",
+    "pricePerVisit": 500,
+    "rating": 4.9,
+    "reviewsCount": 66,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "timeSlots": [
+      "08:30 AM",
+      "10:30 AM",
+      "12:30 PM",
+      "02:30 PM",
+      "04:30 PM",
+      "06:30 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 21,
+    "name": "Youssef Ahmed",
+    "gender": "Male",
+    "age": 27,
+    "email": "madison.collins@x.dummyjson.com",
+    "phone": "+81 259-957-5711",
+    "university": "University of Pennsylvania",
+    "photo": "../img/nurses/male/5. Youssef Ahmed.webp",
+    "experienceYears": 6,
+    "specialty": "Lab Sample Collection",
+    "services": [
+      "Lab Sample Collection",
+      "Home Nursing Visits"
+    ],
+    "bio": "Licensed lab sample collection nurse (University of Pennsylvania) with 6 years of experience delivering compassionate home healthcare.",
+    "city": "Sheikh Zayed",
+    "pricePerVisit": 550,
+    "rating": 4.5,
+    "reviewsCount": 73,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "timeSlots": [
+      "10:00 AM",
+      "12:00 PM",
+      "02:00 PM",
+      "04:00 PM",
+      "06:00 PM",
+      "08:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 22,
+    "name": "Mohamed Khaled",
+    "gender": "Male",
+    "age": 34,
+    "email": "elijah.stewart@x.dummyjson.com",
+    "phone": "+44 468-357-7872",
+    "university": "Georgetown University",
+    "photo": "../img/nurses/male/6. Mohamed Khaled.webp",
+    "experienceYears": 11,
+    "specialty": "Medication Management",
+    "services": [
+      "Medication Management",
+      "Home Nursing Visits",
+      "Vital Signs Monitoring"
+    ],
+    "bio": "Licensed medication management nurse (Georgetown University) with 11 years of experience delivering compassionate home healthcare.",
+    "city": "Maadi",
+    "pricePerVisit": 250,
+    "rating": 4.6,
+    "reviewsCount": 80,
+    "available": true,
+    "availableDays": [
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "timeSlots": [
+      "09:00 AM",
+      "11:00 AM",
+      "01:00 PM",
+      "03:00 PM",
+      "05:00 PM",
+      "07:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 23,
+    "name": "Amr Samir",
+    "gender": "Male",
+    "age": 40,
+    "email": "chloe.morales@x.dummyjson.com",
+    "phone": "+92 468-541-7133",
+    "university": "Syracuse University",
+    "photo": "../img/nurses/male/7. Amr Samir.webp",
+    "experienceYears": 12,
+    "specialty": "Wound Care & Dressing",
+    "services": [
+      "Wound Care & Dressing",
+      "Home Nursing Visits"
+    ],
+    "bio": "Licensed wound care & dressing nurse (Syracuse University) with 12 years of experience delivering compassionate home healthcare.",
+    "city": "Heliopolis",
+    "pricePerVisit": 300,
+    "rating": 4.7,
+    "reviewsCount": 87,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Sun",
+      "Mon",
+      "Wed",
+      "Thu"
+    ],
+    "timeSlots": [
+      "08:30 AM",
+      "10:30 AM",
+      "12:30 PM",
+      "02:30 PM",
+      "04:30 PM",
+      "06:30 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 24,
+    "name": "Karim Adel",
+    "gender": "Male",
+    "age": 31,
+    "email": "mateo.nguyen@x.dummyjson.com",
+    "phone": "+1 341-597-6694",
+    "university": "Columbia University",
+    "photo": "../img/nurses/male/8. Karim Adel.webp",
+    "experienceYears": 10,
+    "specialty": "Elderly Care",
+    "services": [
+      "Elderly Care",
+      "Medication Management",
+      "Vital Signs Monitoring"
+    ],
+    "bio": "Licensed elderly care nurse (Columbia University) with 10 years of experience delivering compassionate home healthcare.",
+    "city": "Nasr City",
+    "pricePerVisit": 350,
+    "rating": 4.8,
+    "reviewsCount": 94,
+    "available": false,
+    "availableDays": [
+      "Sat",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "timeSlots": [
+      "10:00 AM",
+      "12:00 PM",
+      "02:00 PM",
+      "04:00 PM",
+      "06:00 PM",
+      "08:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 25,
+    "name": "Mahmoud Tarek",
+    "gender": "Male",
+    "age": 28,
+    "email": "harper.kelly@x.dummyjson.com",
+    "phone": "+92 518-863-2863",
+    "university": "Boston College",
+    "photo": "../img/nurses/male/9. Mahmoud Tarek.webp",
+    "experienceYears": 2,
+    "specialty": "Home Nursing Visits",
+    "services": [
+      "Home Nursing Visits",
+      "Vital Signs Monitoring"
+    ],
+    "bio": "Licensed home nursing visits nurse (Boston College) with 2 years of experience delivering compassionate home healthcare.",
+    "city": "Cairo",
+    "pricePerVisit": 400,
+    "rating": 4.9,
+    "reviewsCount": 101,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "timeSlots": [
+      "09:00 AM",
+      "11:00 AM",
+      "01:00 PM",
+      "03:00 PM",
+      "05:00 PM",
+      "07:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 26,
+    "name": "Hassan Mostafa",
+    "gender": "Male",
+    "age": 36,
+    "email": "evelyn.gonzalez@x.dummyjson.com",
+    "phone": "+61 708-508-4638",
+    "university": "Washington University in St. Louis",
+    "photo": "../img/nurses/male/10. Hassan Mostafa.webp",
+    "experienceYears": 3,
+    "specialty": "Vital Signs Monitoring",
+    "services": [
+      "Vital Signs Monitoring",
+      "Medication Management",
+      "Elderly Care"
+    ],
+    "bio": "Licensed vital signs monitoring nurse (Washington University in St. Louis) with 3 years of experience delivering compassionate home healthcare.",
+    "city": "Giza",
+    "pricePerVisit": 450,
+    "rating": 4.5,
+    "reviewsCount": 23,
+    "available": true,
+    "availableDays": [
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "timeSlots": [
+      "08:30 AM",
+      "10:30 AM",
+      "12:30 PM",
+      "02:30 PM",
+      "04:30 PM",
+      "06:30 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 27,
+    "name": "Islam Gamal",
+    "gender": "Male",
+    "age": 42,
+    "email": "daniel.cook@x.dummyjson.com",
+    "phone": "+44 254-761-6843",
+    "university": "Columbia University",
+    "photo": "../img/nurses/male/11. Islam Gamal.webp",
+    "experienceYears": 4,
+    "specialty": "Lab Sample Collection",
+    "services": [
+      "Lab Sample Collection",
+      "Home Nursing Visits"
+    ],
+    "bio": "Licensed lab sample collection nurse (Columbia University) with 4 years of experience delivering compassionate home healthcare.",
+    "city": "Alexandria",
+    "pricePerVisit": 500,
+    "rating": 4.6,
+    "reviewsCount": 30,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Sun",
+      "Mon",
+      "Wed",
+      "Thu"
+    ],
+    "timeSlots": [
+      "10:00 AM",
+      "12:00 PM",
+      "02:00 PM",
+      "04:00 PM",
+      "06:00 PM",
+      "08:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 28,
+    "name": "Abdelrahman Ashraf",
+    "gender": "Male",
+    "age": 30,
+    "email": "lily.lee@x.dummyjson.com",
+    "phone": "+1 808-757-9867",
+    "university": "Johns Hopkins University",
+    "photo": "../img/nurses/male/12. Abdelrahman Ashraf.webp",
+    "experienceYears": 5,
+    "specialty": "Medication Management",
+    "services": [
+      "Medication Management",
+      "Home Nursing Visits",
+      "Vital Signs Monitoring"
+    ],
+    "bio": "Licensed medication management nurse (Johns Hopkins University) with 5 years of experience delivering compassionate home healthcare.",
+    "city": "New Cairo",
+    "pricePerVisit": 550,
+    "rating": 4.7,
+    "reviewsCount": 37,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "timeSlots": [
+      "09:00 AM",
+      "11:00 AM",
+      "01:00 PM",
+      "03:00 PM",
+      "05:00 PM",
+      "07:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 29,
+    "name": "Mahmoud Hany",
+    "gender": "Male",
+    "age": 39,
+    "email": "henry.hill@x.dummyjson.com",
+    "phone": "+1 240-833-4680",
+    "university": "University of Illinois--Urbana-Champaign",
+    "photo": "../img/nurses/male/13. Mahmoud Hany.webp",
+    "experienceYears": 6,
+    "specialty": "Wound Care & Dressing",
+    "services": [
+      "Wound Care & Dressing",
+      "Home Nursing Visits"
+    ],
+    "bio": "Licensed wound care & dressing nurse (University of Illinois--Urbana-Champaign) with 6 years of experience delivering compassionate home healthcare.",
+    "city": "Sheikh Zayed",
+    "pricePerVisit": 250,
+    "rating": 4.8,
+    "reviewsCount": 44,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "timeSlots": [
+      "08:30 AM",
+      "10:30 AM",
+      "12:30 PM",
+      "02:30 PM",
+      "04:30 PM",
+      "06:30 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 30,
+    "name": "Ahmed Fathy",
+    "gender": "Male",
+    "age": 33,
+    "email": "addison.wright@x.dummyjson.com",
+    "phone": "+1 514-384-3300",
+    "university": "Syracuse University",
+    "photo": "../img/nurses/male/14. Ahmed Fathy.webp",
+    "experienceYears": 7,
+    "specialty": "Elderly Care",
+    "services": [
+      "Elderly Care",
+      "Medication Management",
+      "Vital Signs Monitoring"
+    ],
+    "bio": "Licensed elderly care nurse (Syracuse University) with 7 years of experience delivering compassionate home healthcare.",
+    "city": "Maadi",
+    "pricePerVisit": 300,
+    "rating": 4.9,
+    "reviewsCount": 51,
+    "available": false,
+    "availableDays": [
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "timeSlots": [
+      "10:00 AM",
+      "12:00 PM",
+      "02:00 PM",
+      "04:00 PM",
+      "06:00 PM",
+      "08:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 31,
+    "name": "Tamer Salah",
+    "gender": "Male",
+    "age": 37,
+    "email": "gabriel.adams@x.dummyjson.com",
+    "phone": "+91 936-400-4116",
+    "university": "Massachusetts Institute of Technology (MIT)",
+    "photo": "../img/nurses/male/15. Tamer Salah.webp",
+    "experienceYears": 8,
+    "specialty": "Home Nursing Visits",
+    "services": [
+      "Home Nursing Visits",
+      "Vital Signs Monitoring"
+    ],
+    "bio": "Licensed home nursing visits nurse (Massachusetts Institute of Technology (MIT)) with 8 years of experience delivering compassionate home healthcare.",
+    "city": "Heliopolis",
+    "pricePerVisit": 350,
+    "rating": 4.5,
+    "reviewsCount": 58,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Sun",
+      "Mon",
+      "Wed",
+      "Thu"
+    ],
+    "timeSlots": [
+      "09:00 AM",
+      "11:00 AM",
+      "01:00 PM",
+      "03:00 PM",
+      "05:00 PM",
+      "07:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 32,
+    "name": "Hossam Ezzat",
+    "gender": "Male",
+    "age": 29,
+    "email": "natalie.harris@x.dummyjson.com",
+    "phone": "+49 584-501-9302",
+    "university": "Washington University in St. Louis",
+    "photo": "../img/nurses/male/16. Hossam Ezzat.webp",
+    "experienceYears": 8,
+    "specialty": "Vital Signs Monitoring",
+    "services": [
+      "Vital Signs Monitoring",
+      "Medication Management",
+      "Elderly Care"
+    ],
+    "bio": "Licensed vital signs monitoring nurse (Washington University in St. Louis) with 8 years of experience delivering compassionate home healthcare.",
+    "city": "Nasr City",
+    "pricePerVisit": 400,
+    "rating": 4.6,
+    "reviewsCount": 65,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "timeSlots": [
+      "08:30 AM",
+      "10:30 AM",
+      "12:30 PM",
+      "02:30 PM",
+      "04:30 PM",
+      "06:30 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 33,
+    "name": "Khaled Wael",
+    "gender": "Male",
+    "age": 32,
+    "email": "carter.baker@x.dummyjson.com",
+    "phone": "+49 787-512-9117",
+    "university": "Washington University in St. Louis",
+    "photo": "../img/nurses/male/17. Khaled Wael.webp",
+    "experienceYears": 10,
+    "specialty": "Lab Sample Collection",
+    "services": [
+      "Lab Sample Collection",
+      "Home Nursing Visits"
+    ],
+    "bio": "Licensed lab sample collection nurse (Washington University in St. Louis) with 10 years of experience delivering compassionate home healthcare.",
+    "city": "Cairo",
+    "pricePerVisit": 450,
+    "rating": 4.7,
+    "reviewsCount": 72,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "timeSlots": [
+      "10:00 AM",
+      "12:00 PM",
+      "02:00 PM",
+      "04:00 PM",
+      "06:00 PM",
+      "08:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 34,
+    "name": "Mohamed Essam",
+    "gender": "Male",
+    "age": 26,
+    "email": "sofia.mitchell@x.dummyjson.com",
+    "phone": "+92 957-686-6804",
+    "university": "University of North Carolina--Chapel Hill",
+    "photo": "../img/nurses/male/18. Mohamed Essam.webp",
+    "experienceYears": 5,
+    "specialty": "Medication Management",
+    "services": [
+      "Medication Management",
+      "Home Nursing Visits",
+      "Vital Signs Monitoring"
+    ],
+    "bio": "Licensed medication management nurse (University of North Carolina--Chapel Hill) with 5 years of experience delivering compassionate home healthcare.",
+    "city": "Giza",
+    "pricePerVisit": 500,
+    "rating": 4.8,
+    "reviewsCount": 79,
+    "available": true,
+    "availableDays": [
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "timeSlots": [
+      "09:00 AM",
+      "11:00 AM",
+      "01:00 PM",
+      "03:00 PM",
+      "05:00 PM",
+      "07:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 35,
+    "name": "Sherif Medhat",
+    "gender": "Male",
+    "age": 30,
+    "email": "jack.ward@x.dummyjson.com",
+    "phone": "+91 857-765-4373",
+    "university": "Pepperdine University",
+    "photo": "../img/nurses/male/19. Sherif Medhat.webp",
+    "experienceYears": 9,
+    "specialty": "Wound Care & Dressing",
+    "services": [
+      "Wound Care & Dressing",
+      "Home Nursing Visits"
+    ],
+    "bio": "Licensed wound care & dressing nurse (Pepperdine University) with 9 years of experience delivering compassionate home healthcare.",
+    "city": "Alexandria",
+    "pricePerVisit": 550,
+    "rating": 4.9,
+    "reviewsCount": 86,
+    "available": true,
+    "availableDays": [
+      "Sat",
+      "Sun",
+      "Mon",
+      "Wed",
+      "Thu"
+    ],
+    "timeSlots": [
+      "08:30 AM",
+      "10:30 AM",
+      "12:30 PM",
+      "02:30 PM",
+      "04:30 PM",
+      "06:30 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  },
+  {
+    "id": 36,
+    "name": "Mina Nabil",
+    "gender": "Male",
+    "age": 34,
+    "email": "harper.turner@x.dummyjson.com",
+    "phone": "+49 980-340-5333",
+    "university": "Boston University",
+    "photo": "../img/nurses/male/20. Mina Nabil.webp",
+    "experienceYears": 13,
+    "specialty": "Elderly Care",
+    "services": [
+      "Elderly Care",
+      "Medication Management",
+      "Vital Signs Monitoring"
+    ],
+    "bio": "Licensed elderly care nurse (Boston University) with 13 years of experience delivering compassionate home healthcare.",
+    "city": "New Cairo",
+    "pricePerVisit": 250,
+    "rating": 4.5,
+    "reviewsCount": 93,
+    "available": false,
+    "availableDays": [
+      "Sat",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "timeSlots": [
+      "10:00 AM",
+      "12:00 PM",
+      "02:00 PM",
+      "04:00 PM",
+      "06:00 PM",
+      "08:00 PM"
+    ],
+    "source": "https://dummyjson.com/users?limit=36"
+  }
+]

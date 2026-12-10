@@ -3,7 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Create Account | Re3aya</title>
+  <title>Create Your Account · Re3aya</title>
+  <meta name="description" content="Join Re3aya as a patient, family member, or licensed nurse to access trusted home nursing care and flexible healthcare opportunities.">
+
+  <!-- Open Graph (WhatsApp, Facebook, LinkedIn) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Re3aya">
+  <meta property="og:title" content="Create Your Account · Re3aya">
+  <meta property="og:description" content="Join Re3aya as a patient, family member, or licensed nurse to access trusted home nursing care and flexible healthcare opportunities.">
+  <meta property="og:image" content="https://abdonagah73.github.io/nurse-web/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://abdonagah73.github.io/nurse-web/pages/signin.html">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Create Your Account · Re3aya">
+  <meta name="twitter:description" content="Join Re3aya as a patient, family member, or licensed nurse to access trusted home nursing care and flexible healthcare opportunities.">
+  <meta name="twitter:image" content="https://abdonagah73.github.io/nurse-web/img/og-image.jpg">
+
+  <!-- Favicon & Apple Touch Icon -->
+  <link rel="icon" type="image/png" href="../img/favicon.png">
+  <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
 
   <!-- Google Font -->
   <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -28,7 +49,7 @@
           <h1 class="h4 fw-bold text-center mb-1">Create Account</h1>
           <p class="text-muted text-center small mb-4">Join Re3aya for home nursing care</p>
 
-          <form action="../index.html" method="get" class="row g-3">
+          <form id="signupForm" action="#" method="post" class="row g-3">
             <div class="col-12">
               <label for="fullname" class="form-label">Full Name</label>
               <input type="text" id="fullname" name="fullname" class="form-control" placeholder="Enter your full name" required>
@@ -81,5 +102,6 @@
     </div>
   </main>
 
+  <script src="../js/auth.js"></script>
 </body>
 </html>

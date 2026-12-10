@@ -3,7 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sign In | Re3aya</title>
+  <title>Sign In · Re3aya</title>
+  <meta name="description" content="Sign in to your Re3aya account to book home nursing visits, manage your family care plan, and view upcoming appointments.">
+
+  <!-- Open Graph (WhatsApp, Facebook, LinkedIn) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Re3aya">
+  <meta property="og:title" content="Sign In · Re3aya">
+  <meta property="og:description" content="Sign in to your Re3aya account to book home nursing visits, manage your family care plan, and view upcoming appointments.">
+  <meta property="og:image" content="https://abdonagah73.github.io/nurse-web/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://abdonagah73.github.io/nurse-web/pages/login.html">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sign In · Re3aya">
+  <meta name="twitter:description" content="Sign in to your Re3aya account to book home nursing visits, manage your family care plan, and view upcoming appointments.">
+  <meta name="twitter:image" content="https://abdonagah73.github.io/nurse-web/img/og-image.jpg">
+
+  <!-- Favicon & Apple Touch Icon -->
+  <link rel="icon" type="image/png" href="../img/favicon.png">
+  <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
 
   <!-- Google Font -->
   <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -28,7 +49,7 @@
           <h1 class="h4 fw-bold text-center mb-1">Welcome Back</h1>
           <p class="text-muted text-center small mb-4">Sign in to your Re3aya account</p>
 
-          <form action="../index.html" method="get" class="row g-3">
+          <form id="loginForm" action="#" method="post" class="row g-3">
             <div class="col-12">
               <label for="email" class="form-label">Email Address</label>
               <input type="email" id="email" name="email" class="form-control" placeholder="Enter your email" required>
@@ -65,5 +86,6 @@
     </div>
   </main>
 
+  <script src="../js/auth.js"></script>
 </body>
 </html>
