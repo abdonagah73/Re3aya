@@ -511,46 +511,6 @@
   },
   {
     "id": 14,
-    "name": "Donia Gamal",
-    "gender": "Female",
-    "age": 37,
-    "email": "charlotte.lopez@x.dummyjson.com",
-    "phone": "+44 373-953-5028",
-    "university": "Northeastern University",
-    "photo": "../img/nurses/female/14. Donia Gamal.webp",
-    "experienceYears": 3,
-    "specialty": "Vital Signs Monitoring",
-    "services": [
-      "Vital Signs Monitoring",
-      "Medication Management",
-      "Elderly Care"
-    ],
-    "bio": "Licensed vital signs monitoring nurse (Northeastern University) with 3 years of experience delivering compassionate home healthcare.",
-    "city": "Maadi",
-    "pricePerVisit": 550,
-    "rating": 4.8,
-    "reviewsCount": 24,
-    "available": true,
-    "availableDays": [
-      "Sun",
-      "Mon",
-      "Tue",
-      "Wed",
-      "Thu",
-      "Fri"
-    ],
-    "timeSlots": [
-      "08:30 AM",
-      "10:30 AM",
-      "12:30 PM",
-      "02:30 PM",
-      "04:30 PM",
-      "06:30 PM"
-    ],
-    "source": "https://dummyjson.com/users?limit=36"
-  },
-  {
-    "id": 15,
     "name": "Farah Essam",
     "gender": "Female",
     "age": 33,
@@ -588,7 +548,7 @@
     "source": "https://dummyjson.com/users?limit=36"
   },
   {
-    "id": 16,
+    "id": 15,
     "name": "Tala Esam",
     "gender": "Female",
     "age": 26,
@@ -628,7 +588,7 @@
     "source": "https://dummyjson.com/users?limit=36"
   },
   {
-    "id": 17,
+    "id": 16,
     "name": "Ahmed Mohamed",
     "gender": "Male",
     "age": 38,
@@ -667,7 +627,7 @@
     "source": "https://dummyjson.com/users?limit=36"
   },
   {
-    "id": 18,
+    "id": 17,
     "name": "Mahmoud Ali",
     "gender": "Male",
     "age": 32,
@@ -707,7 +667,7 @@
     "source": "https://dummyjson.com/users?limit=36"
   },
   {
-    "id": 19,
+    "id": 18,
     "name": "Omar Hassan",
     "gender": "Male",
     "age": 29,
@@ -745,7 +705,7 @@
     "source": "https://dummyjson.com/users?limit=36"
   },
   {
-    "id": 20,
+    "id": 19,
     "name": "Mostafa Ibrahim",
     "gender": "Male",
     "age": 35,
@@ -785,7 +745,7 @@
     "source": "https://dummyjson.com/users?limit=36"
   },
   {
-    "id": 21,
+    "id": 20,
     "name": "Youssef Ahmed",
     "gender": "Male",
     "age": 27,
@@ -824,7 +784,7 @@
     "source": "https://dummyjson.com/users?limit=36"
   },
   {
-    "id": 22,
+    "id": 21,
     "name": "Mohamed Khaled",
     "gender": "Male",
     "age": 34,
@@ -864,7 +824,7 @@
     "source": "https://dummyjson.com/users?limit=36"
   },
   {
-    "id": 23,
+    "id": 22,
     "name": "Amr Samir",
     "gender": "Male",
     "age": 40,
@@ -902,7 +862,7 @@
     "source": "https://dummyjson.com/users?limit=36"
   },
   {
-    "id": 24,
+    "id": 23,
     "name": "Karim Adel",
     "gender": "Male",
     "age": 31,
@@ -942,46 +902,7 @@
     "source": "https://dummyjson.com/users?limit=36"
   },
   {
-    "id": 25,
-    "name": "Mahmoud Tarek",
-    "gender": "Male",
-    "age": 28,
-    "email": "harper.kelly@x.dummyjson.com",
-    "phone": "+92 518-863-2863",
-    "university": "Boston College",
-    "photo": "../img/nurses/male/9. Mahmoud Tarek.webp",
-    "experienceYears": 2,
-    "specialty": "Home Nursing Visits",
-    "services": [
-      "Home Nursing Visits",
-      "Vital Signs Monitoring"
-    ],
-    "bio": "Licensed home nursing visits nurse (Boston College) with 2 years of experience delivering compassionate home healthcare.",
-    "city": "Cairo",
-    "pricePerVisit": 400,
-    "rating": 4.9,
-    "reviewsCount": 101,
-    "available": true,
-    "availableDays": [
-      "Sat",
-      "Sun",
-      "Mon",
-      "Tue",
-      "Wed",
-      "Thu"
-    ],
-    "timeSlots": [
-      "09:00 AM",
-      "11:00 AM",
-      "01:00 PM",
-      "03:00 PM",
-      "05:00 PM",
-      "07:00 PM"
-    ],
-    "source": "https://dummyjson.com/users?limit=36"
-  },
-  {
-    "id": 26,
+    "id": 24,
     "name": "Hassan Mostafa",
     "gender": "Male",
     "age": 36,
@@ -1021,7 +942,7 @@
     "source": "https://dummyjson.com/users?limit=36"
   },
   {
-    "id": 27,
+    "id": 25,
     "name": "Islam Gamal",
     "gender": "Male",
     "age": 42,
@@ -1059,7 +980,7 @@
     "source": "https://dummyjson.com/users?limit=36"
   },
   {
-    "id": 28,
+    "id": 26,
     "name": "Abdelrahman Ashraf",
     "gender": "Male",
     "age": 30,
@@ -1099,7 +1020,7 @@
     "source": "https://dummyjson.com/users?limit=36"
   },
   {
-    "id": 29,
+    "id": 27,
     "name": "Mahmoud Hany",
     "gender": "Male",
     "age": 39,
@@ -1138,7 +1059,7 @@
     "source": "https://dummyjson.com/users?limit=36"
   },
   {
-    "id": 30,
+    "id": 28,
     "name": "Ahmed Fathy",
     "gender": "Male",
     "age": 33,
@@ -1178,7 +1099,7 @@
     "source": "https://dummyjson.com/users?limit=36"
   },
   {
-    "id": 31,
+    "id": 29,
     "name": "Tamer Salah",
     "gender": "Male",
     "age": 37,
@@ -1216,7 +1137,7 @@
     "source": "https://dummyjson.com/users?limit=36"
   },
   {
-    "id": 32,
+    "id": 30,
     "name": "Hossam Ezzat",
     "gender": "Male",
     "age": 29,
@@ -1256,7 +1177,7 @@
     "source": "https://dummyjson.com/users?limit=36"
   },
   {
-    "id": 33,
+    "id": 31,
     "name": "Khaled Wael",
     "gender": "Male",
     "age": 32,
@@ -1295,7 +1216,7 @@
     "source": "https://dummyjson.com/users?limit=36"
   },
   {
-    "id": 34,
+    "id": 32,
     "name": "Mohamed Essam",
     "gender": "Male",
     "age": 26,
@@ -1335,7 +1256,7 @@
     "source": "https://dummyjson.com/users?limit=36"
   },
   {
-    "id": 35,
+    "id": 33,
     "name": "Sherif Medhat",
     "gender": "Male",
     "age": 30,
@@ -1373,7 +1294,7 @@
     "source": "https://dummyjson.com/users?limit=36"
   },
   {
-    "id": 36,
+    "id": 34,
     "name": "Mina Nabil",
     "gender": "Male",
     "age": 34,

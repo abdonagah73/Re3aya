@@ -96,6 +96,7 @@ body {
   height: 100%;
   display: flex;
   flex-direction: column;
+  overflow: hidden;
 }
 
 .nurse-card:hover {
@@ -425,6 +426,53 @@ body {
   }
   100% {
     background-position: -200% 0;
+  }
+}
+
+/* Mobile Responsiveness (Phones < 576px) */
+@media (max-width: 575.98px) {
+  .booking-hero {
+    padding: 1.75rem 0;
+  }
+
+  .booking-hero h1 {
+    font-size: 1.55rem;
+  }
+
+  .nurse-avatar {
+    width: 58px;
+    height: 58px;
+  }
+
+  .nurse-avatar-lg {
+    width: 72px;
+    height: 72px;
+  }
+
+  .status-badge,
+  .gender-badge,
+  .specialty-pill {
+    font-size: 0.72rem;
+    padding: 0.22rem 0.55rem;
+  }
+
+  .nurse-rating,
+  .nurse-phone-link {
+    font-size: 0.8rem;
+  }
+
+  .nurse-price {
+    font-size: 0.95rem;
+  }
+
+  .slot-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+
+  .slot-btn {
+    padding: 0.55rem 0.4rem;
+    font-size: 0.82rem;
   }
 }
 

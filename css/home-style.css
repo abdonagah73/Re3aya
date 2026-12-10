@@ -1,4 +1,9 @@
 /* General Page Styling */
+html,
+body {
+  overflow-x: hidden;
+}
+
 body {
   font-family: 'Rubik', sans-serif;
   background-color: #F7FAFA;
