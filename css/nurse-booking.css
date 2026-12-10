@@ -1,0 +1,447 @@
+/* Re3aya — Nurse Directory & Booking Styles */
+
+:root {
+  --teal-50: #F4FAFB;
+  --teal-100: #E4F4F6;
+  --teal-200: #C8EAEE;
+  --teal-600: #2D9CA9;
+  --teal-700: #247C86;
+  --teal-800: #1F5E65;
+  --teal-900: #184449;
+
+  --surface-bg: #F7FAFA;
+  --surface-card: #FFFFFF;
+  --border-soft: #DCEAED;
+  --text-primary: #1E293B;
+  --text-secondary: #475569;
+
+  --available-bg: #ECFDF5;
+  --available-fg: #065F46;
+  --busy-bg: #FEF2F2;
+  --busy-fg: #991B1B;
+
+  --male-bg: #EFF6FF;
+  --male-fg: #1E40AF;
+  --female-bg: #FDF2F8;
+  --female-fg: #9D174D;
+}
+
+body {
+  background-color: var(--surface-bg);
+  color: var(--text-primary);
+}
+
+/* Compact Teal Hero Banner */
+.booking-hero {
+  background: linear-gradient(135deg, var(--teal-900) 0%, var(--teal-700) 65%, var(--teal-600) 100%);
+  color: #FFFFFF;
+  padding: 2.75rem 0;
+}
+
+.hero-stat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background-color: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #FFFFFF;
+  border-radius: 999px;
+  padding: 0.42rem 0.95rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Filter & Control Panel */
+.filter-panel {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-soft);
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(24, 68, 73, 0.06);
+}
+
+.filter-panel .form-control,
+.filter-panel .form-select,
+.booking-form-card .form-control,
+.booking-form-card .form-select,
+.nurse-switcher-card .form-select {
+  border-color: var(--border-soft);
+  border-radius: 10px;
+}
+
+.filter-panel .form-control:focus,
+.filter-panel .form-select:focus,
+.filter-panel .form-check-input:focus,
+.booking-form-card .form-control:focus,
+.booking-form-card .form-select:focus,
+.nurse-switcher-card .form-select:focus,
+.slot-btn:focus-visible,
+.btn:focus-visible {
+  border-color: var(--teal-700);
+  box-shadow: 0 0 0 0.2rem rgba(36, 124, 134, 0.22);
+  outline: none;
+}
+
+.form-check-input:checked {
+  background-color: var(--teal-700);
+  border-color: var(--teal-700);
+}
+
+/* Nurse Directory Cards */
+.nurse-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-soft);
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(24, 68, 73, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.nurse-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 26px rgba(24, 68, 73, 0.11);
+  border-color: var(--teal-200);
+}
+
+.nurse-avatar {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--teal-100);
+  box-shadow: 0 0 0 1px var(--teal-200);
+  flex-shrink: 0;
+  background-color: var(--teal-50);
+}
+
+.nurse-avatar-lg {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--teal-200);
+  box-shadow: 0 4px 12px rgba(24, 68, 73, 0.12);
+  flex-shrink: 0;
+  background-color: var(--teal-50);
+}
+
+.nurse-avatar-sm {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--teal-100);
+  flex-shrink: 0;
+  background-color: var(--teal-50);
+}
+
+/* Badges with WCAG AA >= 4.5:1 Contrast */
+.status-badge,
+.gender-badge,
+.specialty-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.26rem 0.65rem;
+  border-radius: 999px;
+  line-height: 1.25;
+}
+
+.status-available {
+  background-color: var(--available-bg);
+  color: var(--available-fg);
+}
+
+.status-busy {
+  background-color: var(--busy-bg);
+  color: var(--busy-fg);
+}
+
+.gender-male {
+  background-color: var(--male-bg);
+  color: var(--male-fg);
+}
+
+.gender-female {
+  background-color: var(--female-bg);
+  color: var(--female-fg);
+}
+
+.specialty-pill {
+  background-color: var(--teal-50);
+  color: var(--teal-800);
+  border: 1px solid var(--teal-200);
+}
+
+.nurse-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.9rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.nurse-bio {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 0;
+}
+
+.nurse-phone-link {
+  color: var(--teal-800);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+
+.nurse-phone-link:hover {
+  color: var(--teal-700);
+  text-decoration: underline;
+}
+
+.nurse-price {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--teal-800);
+}
+
+.nurse-rating {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #92400E;
+}
+
+/* Pagination */
+.pagination .page-link {
+  color: var(--teal-800);
+  border-color: var(--border-soft);
+  cursor: pointer;
+}
+
+.pagination .page-link:hover {
+  background-color: var(--teal-50);
+  color: var(--teal-900);
+  border-color: var(--teal-200);
+}
+
+.pagination .page-item.active .page-link {
+  background-color: var(--teal-700);
+  border-color: var(--teal-700);
+  color: #FFFFFF;
+}
+
+.pagination .page-item.disabled .page-link {
+  color: #94A3B8;
+  background-color: #F8FAFC;
+}
+
+/* Booking Page Layout */
+.booking-breadcrumb-bar {
+  background-color: var(--teal-50);
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.booking-breadcrumb-bar a {
+  color: var(--teal-800);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.booking-breadcrumb-bar a:hover {
+  text-decoration: underline;
+}
+
+.booking-summary-card,
+.booking-form-card,
+.nurse-switcher-card,
+.my-bookings-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-soft);
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(24, 68, 73, 0.05);
+}
+
+@media (min-width: 992px) {
+  .booking-sidebar-sticky {
+    position: sticky;
+    top: 96px;
+  }
+}
+
+.day-chip {
+  display: inline-block;
+  padding: 0.2rem 0.55rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  border-radius: 8px;
+  background-color: var(--teal-50);
+  color: var(--teal-800);
+  border: 1px solid var(--teal-200);
+}
+
+/* Interactive Time Slot Pills */
+.slot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(135px, 1fr));
+  gap: 0.65rem;
+}
+
+.slot-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.65rem 0.75rem;
+  border-radius: 10px;
+  border: 1.5px solid var(--border-soft);
+  background-color: #FFFFFF;
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+
+.slot-btn:hover:not(:disabled) {
+  border-color: var(--teal-700);
+  background-color: var(--teal-50);
+  color: var(--teal-900);
+}
+
+.slot-btn.active {
+  background-color: var(--teal-700);
+  border-color: var(--teal-700);
+  color: #FFFFFF;
+}
+
+.slot-btn.active:hover {
+  background-color: var(--teal-800);
+  border-color: var(--teal-800);
+  color: #FFFFFF;
+}
+
+.slot-btn:disabled {
+  background-color: var(--busy-bg);
+  border-color: #FECACA;
+  color: var(--busy-fg);
+  text-decoration: line-through;
+  cursor: not-allowed;
+  opacity: 0.85;
+}
+
+.slot-subtext {
+  font-size: 0.72rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.slot-legend-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 0.3rem;
+}
+
+/* Live Booking Strip */
+.booking-summary-strip {
+  background-color: var(--teal-50);
+  border: 1px solid var(--teal-200);
+  border-radius: 12px;
+  padding: 0.95rem 1.1rem;
+}
+
+/* Confirmation Receipt Card */
+.confirmation-card {
+  background-color: #FFFFFF;
+  border: 1.5px solid #A7F3D0;
+  border-left: 6px solid #059669;
+  border-radius: 16px;
+  box-shadow: 0 10px 28px rgba(5, 150, 105, 0.1);
+}
+
+.booking-ref-badge {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.9rem;
+  font-weight: 700;
+  background-color: var(--available-bg);
+  color: var(--available-fg);
+  border: 1px solid #A7F3D0;
+  padding: 0.35rem 0.75rem;
+  border-radius: 8px;
+}
+
+/* Saved Bookings List */
+.my-booking-item {
+  border: 1px solid var(--border-soft);
+  border-radius: 12px;
+  padding: 1rem;
+  background-color: #FFFFFF;
+  transition: border-color 0.15s ease;
+}
+
+.my-booking-item:hover {
+  border-color: var(--teal-200);
+}
+
+/* Skeleton Loader */
+.skeleton-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-soft);
+  border-radius: 14px;
+  padding: 1.25rem;
+  height: 290px;
+}
+
+.skeleton-line,
+.skeleton-circle {
+  background: linear-gradient(90deg, #E2EEF0 25%, #F1F7F8 50%, #E2EEF0 75%);
+  background-size: 200% 100%;
+  animation: re3ayaShimmer 1.3s infinite linear;
+}
+
+.skeleton-circle {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+}
+
+.skeleton-line {
+  height: 14px;
+  border-radius: 6px;
+}
+
+@keyframes re3ayaShimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .nurse-card,
+  .slot-btn,
+  .my-booking-item {
+    transition: none;
+  }
+
+  .nurse-card:hover {
+    transform: none;
+  }
+
+  .skeleton-line,
+  .skeleton-circle {
+    animation: none;
+  }
+}
