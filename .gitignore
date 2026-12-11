@@ -1,7 +1,5 @@
-# Private local documentation (NOT pushed to GitHub)
-docs/CODE_EXPLANATION.md
-docs/code-guide/
-docs/plans/
+# Private local revision book (NOT pushed to GitHub)
+revision.html
 
 # OS & Editor files
 .DS_Store

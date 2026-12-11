@@ -279,7 +279,7 @@
 
     // Contact & Price row
     var infoFooter = document.createElement('div');
-    infoFooter.className = 'd-flex justify-content-between align-items-center pt-3 mt-auto border-top mb-3';
+    infoFooter.className = 'd-flex flex-wrap justify-content-between align-items-center gap-2 pt-3 mt-auto border-top mb-3';
 
     var phoneLink = document.createElement('a');
     phoneLink.className = 'nurse-phone-link d-inline-flex align-items-center gap-1';
