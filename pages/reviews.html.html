@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Re3aya | Rate a Nurse</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/home-style.css">
+  <link rel="stylesheet" href="../css/reviews.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-3 text-dark" href="../index.html">
+        Re<span class="text-teal">3aya</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3 text-center">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="services.html">Plans &amp; Pricing</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html#services">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="reviews.html">Reviews</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html#about">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+        </ul>
+
+        <div class="d-flex justify-content-center gap-2">
+          <a href="login.html" class="btn btn-outline-teal">Sign In</a>
+          <a href="signin.html" class="btn btn-teal">Create Account</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-7 col-lg-5">
+          <div class="card border-0 shadow-sm p-4">
+
+            <div class="text-center mb-4">
+              <div class="nurse-icon mx-auto mb-2">
+                <i class="fa-solid fa-user-nurse"></i>
+              </div>
+              <h1 class="h3 fw-bold text-teal mb-1">Rate Your Nurse</h1>
+              <p class="text-muted small mb-0">
+                Choose a rating from 1 to 5 stars and write your review.
+              </p>
+            </div>
+
+            <form action="../index.html" method="get">
+              <div class="mb-3">
+                <label for="nurseName" class="form-label">Nurse Name</label>
+                <input type="text" id="nurseName" name="nurseName" class="form-control" placeholder="Enter nurse name" required>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label d-block">Rating (1 to 5 Stars)</label>
+                <div class="star-rating">
+                  <input type="radio" id="star5" name="rating" value="5">
+                  <label for="star5"><i class="fa-solid fa-star"></i></label>
+
+                  <input type="radio" id="star4" name="rating" value="4">
+                  <label for="star4"><i class="fa-solid fa-star"></i></label>
+
+                  <input type="radio" id="star3" name="rating" value="3">
+                  <label for="star3"><i class="fa-solid fa-star"></i></label>
+
+                  <input type="radio" id="star2" name="rating" value="2">
+                  <label for="star2"><i class="fa-solid fa-star"></i></label>
+
+                  <input type="radio" id="star1" name="rating" value="1">
+                  <label for="star1"><i class="fa-solid fa-star"></i></label>
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <label for="reviewText" class="form-label">Your Review</label>
+                <textarea id="reviewText" name="reviewText" class="form-control" rows="4" placeholder="Write your review about the nurse..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-teal w-100 py-2 fw-bold">Submit Review</button>
+            </form>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="contact" class="footer text-light py-4">
+    <div class="container">
+      <div class="row g-4 text-center text-md-start">
+        <div class="col-12 col-md-5">
+          <h4 class="fw-bold text-white mb-2">Re3aya</h4>
+          <p class="text-secondary small mb-0">
+            Trusted home nursing care,
+            <br>regular medical follow-ups,
+            <br>and lab testing at your doorstep.
+          </p>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <h6 class="text-white fw-bold mb-2">Quick Links</h6>
+          <ul class="list-unstyled small mb-0">
+            <li class="mb-1"><a href="../index.html">Home</a></li>
+            <li class="mb-1"><a href="services.html">Plans &amp; Pricing</a></li>
+            <li class="mb-1"><a href="login.html">Sign In</a></li>
+            <li><a href="signin.html">Create Account</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4">
+          <h6 class="text-white fw-bold mb-2">Contact Us</h6>
+          <p class="text-secondary small mb-1">Email: support@re3aya.com</p>
+          <p class="text-secondary small mb-1">Phone: +20 123 456 7890</p>
+          <p class="text-secondary small mb-0">Cairo, Egypt</p>
+        </div>
+      </div>
+
+      <hr class="border-secondary my-3">
+      <p class="text-center text-secondary small mb-0">&copy; 2025 Re3aya. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
