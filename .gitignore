@@ -1,0 +1,11 @@
+# Private local documentation (NOT pushed to GitHub)
+docs/CODE_EXPLANATION.md
+docs/code-guide/
+docs/plans/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
